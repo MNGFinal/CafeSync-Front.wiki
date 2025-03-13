@@ -13,6 +13,8 @@ Firebase Storage는 Google Cloud Storage(GCS) 기반의 파일 저장 서비스�
 📊 Google Cloud Storage(GCS) 기반 → 신뢰성과 확장성이 높음<br/><br/>
 🔥 결론: Firebase Storage는 백엔드 없이도 파일을 쉽게 관리할 수 있기 때문에 선택함.
 
+---
+
 ### 2️⃣ Cloud CDN을 추가한 이유
 Firebase Storage만 사용하면, 이미지/파일을 제공할 때 GCS 원본 서버에서 직접 데이터를 제공해야 함.<br/>
 이 경우 사용자에게 빠르게 제공되지 않으며, 트래픽이 많을 경우 속도가 느려질 수 있음!
@@ -24,8 +26,9 @@ Firebase Storage만 사용하면, 이미지/파일을 제공할 때 GCS 원본 �
 🚀 빠른 응답 속도 → 전 세계 CDN 노드에서 캐싱하여 제공<br/>
 💰 비용 절감 → GCS에서 직접 가져오는 대신, 캐싱된 데이터를 활용해 트래픽 비용 절감<br/>
 📍 글로벌 배포 가능 → 사용자와 가까운 위치에서 데이터를 제공<br/>
-🔒 보안 및 접근 제어 가능 → Signed URL & Signed Cookies 적용 가능<br/><br/>
 🔥 결론: Cloud CDN을 추가하면 Firebase Storage의 파일을 빠르고 효율적으로 제공할 수 있어서 선택함.<br/>
+
+---
 
 ## 📌Firebase 이미지, 파일 저장 및 다운로드 URL 반환 로직
 ![image](https://github.com/user-attachments/assets/31a52a4e-1374-4150-9e25-46f41c76178a)
